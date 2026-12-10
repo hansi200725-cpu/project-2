@@ -1,0 +1,7 @@
+in day 3
+i leant aws instances
+we had done 2 instances
+linux and windows
+in aws a virtual machine is called ec2
+in gcp google compute machine
+aws has ami own operating system

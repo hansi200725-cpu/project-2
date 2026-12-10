@@ -1,0 +1,7 @@
+in day2 i learnt linux commands
+some of them are
+mkdir, ls, cd ..,
+touch,sh,rm *
+and i learnt how to get sign in
+for git hub, aws educate
+
